@@ -15,7 +15,7 @@ public class Reggie {
         System.out.println("\n Your mNumber is: " + mNumber);
 
         String menuChoice = "";
-        menuChoice = SafeInput.getRegExString(in, "Enter your mNumber", "^[OoSsVvQq]$");
+        menuChoice = SafeInput.getRegExString(in, "Enter your menu choice [O - Open | S - Save | V -View | Q - Quit]", "^[OoSsVvQq]$");
 
         System.out.println("\n Your menu choice is: " + menuChoice);
 
